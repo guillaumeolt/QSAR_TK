@@ -101,11 +101,10 @@ Results are saved to the specified output file (default: `results.csv`) and also
 - Selected model
 - Prediction type
 - Predicted value/class
+- Prediction probability
 - Applicability Domain information:
   - 3-NN-based domain assessment (in/out of domain)
-  - NN similarity score
   - SARpy-based domain assessment (in/out of domain)
-  - SARpy Log Ratio score
 
 ## Technical Details
 
