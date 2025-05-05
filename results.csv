@@ -1,0 +1,2 @@
+SMILES,Model,Model_Name,Prediction_Type,Prediction,Probability,In_Domain_NN,Similarity_NN,In_Domain_SARpy,Confidence_SARpy
+CC(C1=CC=C(C=C1)CC2CCCC2=O)C(=O)O,vdss,VDss_BC-Chemprop,classification,0,0.2102369844913482,True,0.6132189099668774,1,inf

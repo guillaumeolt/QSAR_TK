@@ -1,0 +1,2 @@
+Task,Mean cross_entropy,Standard deviation cross_entropy,Fold 0 cross_entropy,Fold 1 cross_entropy,Fold 2 cross_entropy,Fold 3 cross_entropy,Fold 4 cross_entropy
+Value,0.7646020553781725,0.05188451875166252,0.8575705459594426,0.7815647166887606,0.7444940324647016,0.7264252691161384,0.7129557126618198

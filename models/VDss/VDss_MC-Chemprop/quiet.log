@@ -1,0 +1,56 @@
+Fold 0
+Model 0 best validation cross_entropy = 0.743740 on epoch 12
+Model 0 test cross_entropy = 0.857779
+Ensemble test cross_entropy = 0.857779
+Fold 1
+Model 0 best validation cross_entropy = 0.612678 on epoch 14
+Model 0 test cross_entropy = 0.784357
+Ensemble test cross_entropy = 0.784357
+Fold 2
+Model 0 best validation cross_entropy = 0.741971 on epoch 18
+Model 0 test cross_entropy = 0.744934
+Ensemble test cross_entropy = 0.744934
+Fold 3
+Model 0 best validation cross_entropy = 0.670696 on epoch 29
+Model 0 test cross_entropy = 0.725996
+Ensemble test cross_entropy = 0.725996
+Fold 4
+Model 0 best validation cross_entropy = 0.699489 on epoch 10
+Model 0 test cross_entropy = 0.712191
+Ensemble test cross_entropy = 0.712191
+5-fold cross validation
+	Seed 0 ==> test cross_entropy = 0.857779
+	Seed 1 ==> test cross_entropy = 0.784357
+	Seed 2 ==> test cross_entropy = 0.744934
+	Seed 3 ==> test cross_entropy = 0.725996
+	Seed 4 ==> test cross_entropy = 0.712191
+Overall test cross_entropy = 0.765051 +/- 0.052336
+Elapsed time = 0:02:47
+Fold 0
+Model 0 best validation cross_entropy = 0.743639 on epoch 12
+Model 0 test cross_entropy = 0.857571
+Ensemble test cross_entropy = 0.857571
+Fold 1
+Model 0 best validation cross_entropy = 0.614751 on epoch 14
+Model 0 test cross_entropy = 0.781565
+Ensemble test cross_entropy = 0.781565
+Fold 2
+Model 0 best validation cross_entropy = 0.743206 on epoch 18
+Model 0 test cross_entropy = 0.744494
+Ensemble test cross_entropy = 0.744494
+Fold 3
+Model 0 best validation cross_entropy = 0.669578 on epoch 29
+Model 0 test cross_entropy = 0.726425
+Ensemble test cross_entropy = 0.726425
+Fold 4
+Model 0 best validation cross_entropy = 0.698847 on epoch 10
+Model 0 test cross_entropy = 0.712956
+Ensemble test cross_entropy = 0.712956
+5-fold cross validation
+	Seed 0 ==> test cross_entropy = 0.857571
+	Seed 1 ==> test cross_entropy = 0.781565
+	Seed 2 ==> test cross_entropy = 0.744494
+	Seed 3 ==> test cross_entropy = 0.726425
+	Seed 4 ==> test cross_entropy = 0.712956
+Overall test cross_entropy = 0.764602 +/- 0.051885
+Elapsed time = 0:03:05

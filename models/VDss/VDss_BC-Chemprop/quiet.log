@@ -1,0 +1,28 @@
+Fold 0
+Model 0 best validation auc = 0.793275 on epoch 28
+Model 0 test auc = 0.873392
+Ensemble test auc = 0.873392
+Fold 1
+Model 0 best validation auc = 0.866667 on epoch 16
+Model 0 test auc = 0.832428
+Ensemble test auc = 0.832428
+Fold 2
+Model 0 best validation auc = 0.834215 on epoch 20
+Model 0 test auc = 0.797947
+Ensemble test auc = 0.797947
+Fold 3
+Model 0 best validation auc = 0.882422 on epoch 27
+Model 0 test auc = 0.822457
+Ensemble test auc = 0.822457
+Fold 4
+Model 0 best validation auc = 0.828162 on epoch 23
+Model 0 test auc = 0.882128
+Ensemble test auc = 0.882128
+5-fold cross validation
+	Seed 0 ==> test auc = 0.873392
+	Seed 1 ==> test auc = 0.832428
+	Seed 2 ==> test auc = 0.797947
+	Seed 3 ==> test auc = 0.822457
+	Seed 4 ==> test auc = 0.882128
+Overall test auc = 0.841670 +/- 0.031652
+Elapsed time = 0:02:52
